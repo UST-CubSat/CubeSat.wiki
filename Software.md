@@ -2,7 +2,7 @@
 * Introduction: http://www.psatellite.com/products/sct/cubesat-toolbox/
 * Price: http://support.psatellite.com/cst/index.php
 
-2. PSS SCT 
+2. PSS SCT (already available)
 
 3. MATLAB Aerospace Toolbox/Blockset (already available)
 
