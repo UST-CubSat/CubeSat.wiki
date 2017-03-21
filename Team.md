@@ -1,5 +1,6 @@
 Xun Huang (Proj leader)
 
-1. Wangqiao Chen (RA)
-2. Hanbo Jiang (will join Sep 2017)
-3. Trying to attract more local UST students...
+1. Dr. Pokwang Kwan
+2. Wangqiao Chen (RA)
+3. Hanbo Jiang (will join Sep 2017)
+4. Trying to attract more local UST students...
