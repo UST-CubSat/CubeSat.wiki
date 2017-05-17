@@ -12,5 +12,8 @@
 *  Install celestlab by typing the command: atomsInstall("celestlab") (http://atoms.scilab.org/toolboxes/celestlab, CelestLab is a Scilab toolbox for Space Flight Dynamics)
 *  Open ATMOS, and click Aerospace, then install Aerospace blackest, CelesLabX, etc.  
 *  Quit scilab, then open scilab and can see the new aerospace module. 
+*  From the menu, CelesLab demo tool. 
+
+
 
  
