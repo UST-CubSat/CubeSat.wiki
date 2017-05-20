@@ -1,5 +1,10 @@
 4 hrs task: 
 
+Objectives: 
+* Learn Scilab and aerospace toolbox.
+* Learn fundamentals of astronautic dynamics. 
+* Gain some feeling of simulation. 
+
 Week 1: 
 Preparation: Read the website of Scilab (http://www.scilab.org) and understand how to download Ver 5.5.x and install on your own computer. Then, install aerospace blackset by ATMOS inside Scilab (Menu->Applications->Atmos). Finally, read the reference: Paweł ZAGÓRSKI, Wojciech GREGA, "Aerospace Blockset for Xcos – Open source tool for aerospace systems numerical computation and simulation", Measurement Automation Monitoring, Dec. 2015, vol. 61, no. 12.   
 
