@@ -11,3 +11,5 @@ Second, study the Xcos code (blocks) and answer the following questions (if nece
 1. What it the meaning for each parameters inside "set_Kepkerian_input"? 
 2. What is "Modified Julian Day" and why it is usually adopted in astronautics? 
 3. From the start to the end, try to figure out and explain the function of each block.  
+
+Third, prepare and submit the lab report. 
