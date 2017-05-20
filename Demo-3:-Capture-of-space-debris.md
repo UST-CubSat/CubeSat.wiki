@@ -1,9 +1,9 @@
 10 hr lab work
 
 Objectives: 
-(1) Understand MATLAB/Simulink.
-(2) Know how to build a simulation for practical spaceship problem.
-(3) Learn CAD/dynamics modeling/control design. 
+* Understand MATLAB/Simulink.
+* Know how to build a simulation for practical spaceship problem.
+* Learn CAD/dynamics modeling/control design. 
 
 Description: 
 First, read the background materials and watch videos offered during the lecture to understand the space debris problem. 
