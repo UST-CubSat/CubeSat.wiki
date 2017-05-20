@@ -1,6 +1,6 @@
 10 hr lab work
 
-Tasks: 
+Objectives: 
 (1) Understand MATLAB/Simulink.
 (2) Know how to build a simulation for practical spaceship problem.
 (3) Learn CAD/dynamics modeling/control design. 
