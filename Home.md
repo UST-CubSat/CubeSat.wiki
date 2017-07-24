@@ -1,4 +1,1 @@
-Welcome to the CubeSat wiki!
-
-For the record, we will keep each steps of this CubeSat project here. For more details, please refer to the relevant pages. 
- 
+Since 2016, the university kindly offers resource to support the initiative of CubeSat teaching and research at HKUST. This Wiki focuses on the preparation and information directly related to an experiential course for undergraduates. On the other hand we have identified a couple of possible research directions and will open more information later. 
